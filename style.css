@@ -1,0 +1,18 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #211c17; color: #f3ede4;
+  font: 17px/1.6 "Avenir Next", Avenir, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 640px; margin: 0 auto; padding: 56px 24px 80px; }
+h1 { font-size: 40px; font-weight: 800; letter-spacing: 0.02em; margin: 0 0 4px; line-height: 1.15; }
+h2 { font-size: 20px; font-weight: 700; margin: 40px 0 8px; }
+p, li { color: #cfc6b8; }
+p { margin: 0 0 14px; }
+ul { padding-left: 20px; margin: 0 0 14px; }
+a { color: #f0b541; }
+.sub { color: #9c9284; margin-bottom: 32px; }
+.card { background: #332b24; border-radius: 14px; padding: 18px 20px; margin: 24px 0; }
+.card p { margin: 0; color: #f3ede4; }
+nav { margin-top: 56px; font-size: 15px; }
+nav a { margin-right: 18px; }
